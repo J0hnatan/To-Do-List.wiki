@@ -2,7 +2,7 @@
 
 _What can I do?_ I'm thinking of a platform that allows users to make to-do lists. I'm thinking users can make an account to keep their information when they log off and log in. 
 
-_What can a user do on the platform?_ The user should be able to create tasks to do. These items should be neatly organized in a list. The user should be able to also create multiple lists if they like. If they wanted to shar their lists, they should have the option to do that.
+_What can a user do on the platform?_ The user should be able to create tasks to do. These items should be neatly organized in a list. The user should be able to also create multiple lists if they like. If they wanted to share their lists, they should have the option to do that.
 
 When the user opens the platform, their lists should pop up orderly. Any task should be able to be favorited which will move it to the top of the list. 
 
