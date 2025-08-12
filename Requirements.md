@@ -8,4 +8,4 @@ When the user opens the platform, their lists should pop up orderly. Any task sh
 
 I want to the lists to be openly comparable to each other with the top tasks displaying. The user can click on a list to expand it to see the full list of tasks.
 
-_Anything else?_ The platform should allow the tasks to be able to be scheduled. Allow for reminders. Attach notes and files. Finally, if the user wanted a task to repeat, they should have the option to do that. 
+_Anything else?_ The platform should allow the tasks to be able to be scheduled. Allow for reminders. Attach notes and files. Finally, if the user wanted a task to repeat, they should have the option to do that. The user of course should be able to check off a task. Once a task is checked off, it will be archived in case the user wants to revisit it.
